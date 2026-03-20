@@ -1,4 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Claude Agent SDK Playground
+
+## Overview
+
+This is a Next.js web application that demonstrates the capabilities of the Claude Agent SDK. It provides an interactive chat interface where you can communicate with Claude AI, which has the ability to execute various development tools directly on your local machine.
+
+## What It Does
+
+This project creates a conversational AI assistant with real-world capabilities:
+
+- **Interactive Chat Interface**: A modern, responsive chat UI built with React and Next.js
+- **Tool Execution**: Claude can execute various development tools including:
+  - `Bash` - Run shell commands
+  - `Read` - Read files from the filesystem
+  - `Write` - Create or modify files
+  - `Edit` - Make precise edits to existing files
+  - `Glob` - Search for files using patterns
+  - `Grep` - Search for content within files
+  - And more...
+
+- **Session Management**: Maintains conversation context across multiple messages
+- **Real-time Streaming**: Server-Sent Events (SSE) for smooth, real-time responses
+- **Tool Visibility**: Visual feedback showing which tools Claude is using and their results
+
+## Key Features
+
+- Built with Next.js 16 and React 19
+- Modern UI components using shadcn/ui and Tailwind CSS
+- TypeScript for type safety
+- Dark mode interface
+- Suggested prompts to get started quickly
+- Server-side streaming with SSE
+- Abort capability for long-running requests
+
+## Use Cases
+
+This playground is ideal for:
+
+- Exploring the Claude Agent SDK capabilities
+- Understanding how to integrate AI agents into web applications
+- Learning how to build tool-enabled AI assistants
+- Prototyping AI-powered development tools
+
+## Technology Stack
+
+- **Framework**: Next.js 16
+- **AI SDK**: @anthropic-ai/claude-agent-sdk
+- **UI**: React 19, Tailwind CSS, shadcn/ui
+- **Language**: TypeScript
+- **Runtime**: Node.js (required for tool execution)
 
 ## Getting Started
 
@@ -13,24 +62,3 @@ pnpm dev
 # or
 bun dev
 ```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
